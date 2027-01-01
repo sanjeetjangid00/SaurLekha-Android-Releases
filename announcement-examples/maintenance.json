@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "defaultTimeZone": "Asia/Kolkata",
+  "announcements": [
+    {
+      "id": "maintenance_example",
+      "revision": 1,
+      "enabled": true,
+      "type": "maintenance",
+      "priority": 900,
+      "title": "Scheduled Maintenance Tonight",
+      "description": "Cloud sync may be temporarily slower between 11:00 PM and 11:30 PM IST. Your offline records remain safe.",
+      "imagePath": null,
+      "imageRequired": false,
+      "accessibilityDescription": null,
+      "layout": "important_notice",
+      "accentColor": "#8A5300",
+      "startAt": "2027-02-01T00:00:00+05:30",
+      "endAt": "2027-02-02T00:00:00+05:30",
+      "frequency": "once_per_day",
+      "dismissible": true,
+      "showCloseButton": true,
+      "primaryButton": {
+        "text": "Understood",
+        "action": "dismiss",
+        "target": null
+      },
+      "secondaryButton": null,
+      "minVersionCode": null,
+      "maxVersionCode": null,
+      "animation": "slide_up"
+    }
+  ]
+}

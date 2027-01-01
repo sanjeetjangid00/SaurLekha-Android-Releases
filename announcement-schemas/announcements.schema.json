@@ -1,0 +1,194 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/sanjeetjangid00/SaurLekha-Android-Releases/main/announcement-schemas/announcements.schema.json",
+  "title": "SaurLekha Remote Announcements Configuration",
+  "description": "Versioned configuration schema (v1) for SaurLekha dynamic in-app announcements.",
+  "type": "object",
+  "required": ["schemaVersion", "enabled", "defaultTimeZone", "announcements"],
+  "additionalProperties": true,
+  "properties": {
+    "schemaVersion": {
+      "type": "integer",
+      "const": 1
+    },
+    "enabled": {
+      "type": "boolean"
+    },
+    "defaultTimeZone": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64
+    },
+    "announcements": {
+      "type": "array",
+      "maxItems": 50,
+      "items": {
+        "$ref": "#/$defs/announcement"
+      }
+    }
+  },
+  "$defs": {
+    "button": {
+      "type": "object",
+      "required": ["text", "action"],
+      "additionalProperties": true,
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40
+        },
+        "action": {
+          "type": "string",
+          "enum": ["dismiss", "open_url", "navigate_to_screen"]
+        },
+        "target": {
+          "type": ["string", "null"],
+          "maxLength": 300
+        }
+      }
+    },
+    "announcement": {
+      "type": "object",
+      "required": [
+        "id",
+        "revision",
+        "enabled",
+        "type",
+        "priority",
+        "title",
+        "description",
+        "layout",
+        "accentColor",
+        "startAt",
+        "endAt",
+        "frequency",
+        "primaryButton",
+        "animation"
+      ],
+      "additionalProperties": true,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9_-]{0,63}$"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000000
+        },
+        "enabled": {
+          "type": "boolean"
+        },
+        "type": {
+          "type": "string",
+          "enum": ["festival", "promotion", "feature", "notice", "maintenance", "general"]
+        },
+        "priority": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 10000
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "description": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 800
+        },
+        "imagePath": {
+          "type": ["string", "null"],
+          "pattern": "^assets/announcements/[a-z0-9-]+/[a-z0-9._-]+\\.(webp|png|jpg|jpeg)$",
+          "maxLength": 200
+        },
+        "imageRequired": {
+          "type": "boolean",
+          "default": false
+        },
+        "accessibilityDescription": {
+          "type": ["string", "null"],
+          "maxLength": 240
+        },
+        "imageVersion": {
+          "type": ["string", "null"],
+          "maxLength": 64
+        },
+        "imageSha256": {
+          "type": ["string", "null"],
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "layout": {
+          "type": "string",
+          "enum": [
+            "celebration",
+            "standard",
+            "image_banner",
+            "important_notice",
+            "feature_highlight",
+            "minimal",
+            "promotional"
+          ]
+        },
+        "accentColor": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+        },
+        "timeZone": {
+          "type": ["string", "null"],
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "startAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "endAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "dateConfirmationRequired": {
+          "type": "boolean",
+          "default": false
+        },
+        "frequency": {
+          "type": "string",
+          "enum": ["once", "once_per_day", "once_per_session", "every_launch"]
+        },
+        "dismissible": {
+          "type": "boolean",
+          "default": true
+        },
+        "showCloseButton": {
+          "type": "boolean",
+          "default": true
+        },
+        "primaryButton": {
+          "$ref": "#/$defs/button"
+        },
+        "secondaryButton": {
+          "anyOf": [
+            { "$ref": "#/$defs/button" },
+            { "type": "null" }
+          ]
+        },
+        "minVersionCode": {
+          "type": ["integer", "null"],
+          "minimum": 1,
+          "maximum": 1000000
+        },
+        "maxVersionCode": {
+          "type": ["integer", "null"],
+          "minimum": 1,
+          "maximum": 1000000
+        },
+        "animation": {
+          "type": "string",
+          "enum": ["none", "fade", "scale", "slide_up", "confetti"]
+        }
+      }
+    }
+  }
+}

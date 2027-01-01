@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "defaultTimeZone": "Asia/Kolkata",
+  "announcements": [
+    {
+      "id": "independence_day_2027",
+      "revision": 1,
+      "enabled": true,
+      "type": "festival",
+      "priority": 800,
+      "title": "Happy Independence Day!",
+      "description": "Proudly powering India's clean solar energy journey together.",
+      "imagePath": "assets/announcements/independence-day/banner.webp",
+      "imageRequired": false,
+      "accessibilityDescription": "Happy Independence Day greeting banner from SaurLekha",
+      "layout": "celebration",
+      "accentColor": "#15803D",
+      "startAt": "2027-08-15T00:00:00+05:30",
+      "endAt": "2027-08-16T00:00:00+05:30",
+      "frequency": "once",
+      "dismissible": true,
+      "showCloseButton": true,
+      "primaryButton": {
+        "text": "Jai Hind",
+        "action": "dismiss",
+        "target": null
+      },
+      "secondaryButton": null,
+      "minVersionCode": null,
+      "maxVersionCode": null,
+      "animation": "fade"
+    }
+  ]
+}

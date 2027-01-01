@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "defaultTimeZone": "Asia/Kolkata",
+  "announcements": [
+    {
+      "id": "festival_template_2027",
+      "revision": 1,
+      "enabled": false,
+      "type": "festival",
+      "priority": 800,
+      "title": "Happy Festival!",
+      "description": "Warm wishes to you and your business from Team SaurLekha.",
+      "imagePath": "assets/announcements/general/banner.webp",
+      "imageRequired": false,
+      "accessibilityDescription": "Festival greeting banner from SaurLekha",
+      "layout": "celebration",
+      "accentColor": "#F59E0B",
+      "startAt": "2099-01-01T00:00:00+05:30",
+      "endAt": "2099-01-02T00:00:00+05:30",
+      "dateConfirmationRequired": true,
+      "frequency": "once",
+      "dismissible": true,
+      "showCloseButton": true,
+      "primaryButton": {
+        "text": "Thank You",
+        "action": "dismiss",
+        "target": null
+      },
+      "secondaryButton": null,
+      "minVersionCode": null,
+      "maxVersionCode": null,
+      "animation": "confetti"
+    }
+  ]
+}

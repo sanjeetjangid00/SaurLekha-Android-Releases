@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "defaultTimeZone": "Asia/Kolkata",
+  "announcements": [
+    {
+      "id": "holi_2027",
+      "revision": 1,
+      "enabled": false,
+      "type": "festival",
+      "priority": 800,
+      "title": "Happy Holi! होली की हार्दिक शुभकामनाएं!",
+      "description": "May this festival of colors bring joy, energy, and growth to your solar business. Set the confirmed Holi date before enabling.",
+      "imagePath": "assets/announcements/holi/banner.webp",
+      "imageRequired": false,
+      "accessibilityDescription": "Happy Holi greeting banner from SaurLekha",
+      "layout": "celebration",
+      "accentColor": "#DB2777",
+      "startAt": "2099-01-01T00:00:00+05:30",
+      "endAt": "2099-01-02T00:00:00+05:30",
+      "dateConfirmationRequired": true,
+      "frequency": "once",
+      "dismissible": true,
+      "showCloseButton": true,
+      "primaryButton": {
+        "text": "Celebrate",
+        "action": "dismiss",
+        "target": null
+      },
+      "secondaryButton": null,
+      "minVersionCode": null,
+      "maxVersionCode": null,
+      "animation": "confetti"
+    }
+  ]
+}

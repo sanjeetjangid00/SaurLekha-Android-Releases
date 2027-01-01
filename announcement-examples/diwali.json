@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "defaultTimeZone": "Asia/Kolkata",
+  "announcements": [
+    {
+      "id": "diwali_2027",
+      "revision": 1,
+      "enabled": false,
+      "type": "festival",
+      "priority": 800,
+      "title": "Happy Diwali! शुभ दीपावली!",
+      "description": "Wishing you brightness, prosperity, and sunny growth this festive season. Set the confirmed Diwali date before enabling.",
+      "imagePath": "assets/announcements/diwali/banner.webp",
+      "imageRequired": false,
+      "accessibilityDescription": "Happy Diwali greeting banner from SaurLekha",
+      "layout": "celebration",
+      "accentColor": "#D97706",
+      "startAt": "2099-01-01T00:00:00+05:30",
+      "endAt": "2099-01-02T00:00:00+05:30",
+      "dateConfirmationRequired": true,
+      "frequency": "once",
+      "dismissible": true,
+      "showCloseButton": true,
+      "primaryButton": {
+        "text": "Thank You",
+        "action": "dismiss",
+        "target": null
+      },
+      "secondaryButton": null,
+      "minVersionCode": null,
+      "maxVersionCode": null,
+      "animation": "confetti"
+    }
+  ]
+}

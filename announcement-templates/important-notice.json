@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "defaultTimeZone": "Asia/Kolkata",
+  "announcements": [
+    {
+      "id": "important_notice_template",
+      "revision": 1,
+      "enabled": false,
+      "type": "notice",
+      "priority": 1000,
+      "title": "Important Business Notice",
+      "description": "Share critical policy updates, billing reminders, or urgent guidance here.",
+      "imagePath": "assets/announcements/important-notices/banner.webp",
+      "imageRequired": false,
+      "accessibilityDescription": "Important notice from SaurLekha",
+      "layout": "important_notice",
+      "accentColor": "#B91C1C",
+      "startAt": "2099-01-01T00:00:00+05:30",
+      "endAt": "2099-01-08T00:00:00+05:30",
+      "frequency": "once",
+      "dismissible": true,
+      "showCloseButton": true,
+      "primaryButton": {
+        "text": "Understood",
+        "action": "dismiss",
+        "target": null
+      },
+      "secondaryButton": null,
+      "minVersionCode": null,
+      "maxVersionCode": null,
+      "animation": "fade"
+    }
+  ]
+}

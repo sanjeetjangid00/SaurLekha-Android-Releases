@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "defaultTimeZone": "Asia/Kolkata",
+  "announcements": [
+    {
+      "id": "disabled_sample",
+      "revision": 1,
+      "enabled": false,
+      "type": "general",
+      "priority": 300,
+      "title": "Draft Announcement (Disabled)",
+      "description": "This announcement is saved safely but will not appear until enabled is changed to true.",
+      "imagePath": null,
+      "imageRequired": false,
+      "accessibilityDescription": null,
+      "layout": "standard",
+      "accentColor": "#0F6CBD",
+      "startAt": "2027-01-01T00:00:00+05:30",
+      "endAt": "2027-12-31T23:59:59+05:30",
+      "frequency": "once",
+      "dismissible": true,
+      "showCloseButton": true,
+      "primaryButton": { "text": "Okay", "action": "dismiss", "target": null },
+      "secondaryButton": null,
+      "minVersionCode": null,
+      "maxVersionCode": null,
+      "animation": "fade"
+    }
+  ]
+}

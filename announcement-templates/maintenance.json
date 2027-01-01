@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "defaultTimeZone": "Asia/Kolkata",
+  "announcements": [
+    {
+      "id": "maintenance_template",
+      "revision": 1,
+      "enabled": false,
+      "type": "maintenance",
+      "priority": 900,
+      "title": "Scheduled Maintenance",
+      "description": "Cloud sync will be briefly paused during maintenance. Your offline records remain safe on your device.",
+      "imagePath": "assets/announcements/maintenance/banner.webp",
+      "imageRequired": false,
+      "accessibilityDescription": "Scheduled maintenance notice",
+      "layout": "important_notice",
+      "accentColor": "#8A5300",
+      "startAt": "2099-01-01T00:00:00+05:30",
+      "endAt": "2099-01-02T00:00:00+05:30",
+      "frequency": "once_per_day",
+      "dismissible": true,
+      "showCloseButton": true,
+      "primaryButton": {
+        "text": "Got It",
+        "action": "dismiss",
+        "target": null
+      },
+      "secondaryButton": null,
+      "minVersionCode": null,
+      "maxVersionCode": null,
+      "animation": "slide_up"
+    }
+  ]
+}

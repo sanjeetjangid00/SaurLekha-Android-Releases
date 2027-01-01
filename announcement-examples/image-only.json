@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "defaultTimeZone": "Asia/Kolkata",
+  "announcements": [
+    {
+      "id": "image_only_example",
+      "revision": 1,
+      "enabled": true,
+      "type": "festival",
+      "priority": 800,
+      "title": "Season's Greetings",
+      "description": "",
+      "imagePath": "assets/announcements/general/banner.webp",
+      "imageRequired": true,
+      "accessibilityDescription": "Full greeting poster from Team SaurLekha wishing prosperity and success",
+      "layout": "image_banner",
+      "accentColor": "#0F6CBD",
+      "startAt": "2027-01-01T00:00:00+05:30",
+      "endAt": "2027-01-03T00:00:00+05:30",
+      "frequency": "once",
+      "dismissible": true,
+      "showCloseButton": true,
+      "primaryButton": {
+        "text": "Close",
+        "action": "dismiss",
+        "target": null
+      },
+      "secondaryButton": null,
+      "minVersionCode": null,
+      "maxVersionCode": null,
+      "animation": "fade"
+    }
+  ]
+}

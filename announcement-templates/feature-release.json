@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "defaultTimeZone": "Asia/Kolkata",
+  "announcements": [
+    {
+      "id": "feature_release_template",
+      "revision": 1,
+      "enabled": false,
+      "type": "feature",
+      "priority": 700,
+      "title": "New Feature Available",
+      "description": "Highlight the new capability and guide users to the right screen or Release Notes.",
+      "imagePath": "assets/announcements/new-features/banner.webp",
+      "imageRequired": false,
+      "accessibilityDescription": "New feature preview banner",
+      "layout": "feature_highlight",
+      "accentColor": "#0F6CBD",
+      "startAt": "2099-01-01T00:00:00+05:30",
+      "endAt": "2099-01-15T00:00:00+05:30",
+      "frequency": "once",
+      "dismissible": true,
+      "showCloseButton": true,
+      "primaryButton": {
+        "text": "See What's New",
+        "action": "navigate_to_screen",
+        "target": "release_notes"
+      },
+      "secondaryButton": {
+        "text": "Dismiss",
+        "action": "dismiss",
+        "target": null
+      },
+      "minVersionCode": 9,
+      "maxVersionCode": null,
+      "animation": "scale"
+    }
+  ]
+}

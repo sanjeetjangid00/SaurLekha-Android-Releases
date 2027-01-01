@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "defaultTimeZone": "Asia/Kolkata",
+  "announcements": [
+    {
+      "id": "new_year_2027",
+      "revision": 1,
+      "enabled": true,
+      "type": "festival",
+      "priority": 800,
+      "title": "Happy New Year 2027!",
+      "description": "Wishing you and your business a successful and prosperous New Year.",
+      "imagePath": "assets/announcements/new-year/banner.webp",
+      "imageRequired": false,
+      "accessibilityDescription": "Happy New Year 2027 greeting banner from SaurLekha",
+      "layout": "celebration",
+      "accentColor": "#F59E0B",
+      "startAt": "2027-01-01T00:00:00+05:30",
+      "endAt": "2027-01-02T00:00:00+05:30",
+      "frequency": "once",
+      "dismissible": true,
+      "showCloseButton": true,
+      "primaryButton": {
+        "text": "Thank You",
+        "action": "dismiss",
+        "target": null
+      },
+      "secondaryButton": null,
+      "minVersionCode": null,
+      "maxVersionCode": null,
+      "animation": "confetti"
+    }
+  ]
+}

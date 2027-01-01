@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "defaultTimeZone": "Asia/Kolkata",
+  "announcements": [
+    {
+      "id": "republic_day_2027",
+      "revision": 1,
+      "enabled": true,
+      "type": "festival",
+      "priority": 800,
+      "title": "Happy Republic Day!",
+      "description": "Warm wishes on Republic Day from Team SaurLekha.",
+      "imagePath": "assets/announcements/republic-day/banner.webp",
+      "imageRequired": false,
+      "accessibilityDescription": "Happy Republic Day greeting banner from SaurLekha",
+      "layout": "celebration",
+      "accentColor": "#EA580C",
+      "startAt": "2027-01-26T00:00:00+05:30",
+      "endAt": "2027-01-27T00:00:00+05:30",
+      "frequency": "once",
+      "dismissible": true,
+      "showCloseButton": true,
+      "primaryButton": {
+        "text": "Jai Hind",
+        "action": "dismiss",
+        "target": null
+      },
+      "secondaryButton": null,
+      "minVersionCode": null,
+      "maxVersionCode": null,
+      "animation": "fade"
+    }
+  ]
+}

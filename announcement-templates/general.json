@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "defaultTimeZone": "Asia/Kolkata",
+  "announcements": [
+    {
+      "id": "general_template",
+      "revision": 1,
+      "enabled": false,
+      "type": "general",
+      "priority": 300,
+      "title": "Announcement Title",
+      "description": "Write a short, clear message for SaurLekha users here.",
+      "imagePath": "assets/announcements/general/banner.webp",
+      "imageRequired": false,
+      "accessibilityDescription": "General announcement banner",
+      "layout": "standard",
+      "accentColor": "#0F6CBD",
+      "startAt": "2099-01-01T00:00:00+05:30",
+      "endAt": "2099-01-08T00:00:00+05:30",
+      "frequency": "once",
+      "dismissible": true,
+      "showCloseButton": true,
+      "primaryButton": {
+        "text": "Okay",
+        "action": "dismiss",
+        "target": null
+      },
+      "secondaryButton": null,
+      "minVersionCode": null,
+      "maxVersionCode": null,
+      "animation": "fade"
+    }
+  ]
+}

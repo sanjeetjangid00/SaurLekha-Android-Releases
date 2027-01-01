@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "defaultTimeZone": "Asia/Kolkata",
+  "announcements": [
+    {
+      "id": "promotion_template",
+      "revision": 1,
+      "enabled": false,
+      "type": "promotion",
+      "priority": 500,
+      "title": "Special Offer for Solar Partners",
+      "description": "Describe your limited-time offer clearly in 1-2 sentences.",
+      "imagePath": "assets/announcements/promotions/banner.webp",
+      "imageRequired": false,
+      "accessibilityDescription": "Promotional offer banner from SaurLekha",
+      "layout": "promotional",
+      "accentColor": "#0F6CBD",
+      "startAt": "2099-01-01T00:00:00+05:30",
+      "endAt": "2099-01-15T00:00:00+05:30",
+      "frequency": "once_per_day",
+      "dismissible": true,
+      "showCloseButton": true,
+      "primaryButton": {
+        "text": "Explore",
+        "action": "navigate_to_screen",
+        "target": "quotations"
+      },
+      "secondaryButton": {
+        "text": "Later",
+        "action": "dismiss",
+        "target": null
+      },
+      "minVersionCode": null,
+      "maxVersionCode": null,
+      "animation": "scale"
+    }
+  ]
+}

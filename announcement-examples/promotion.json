@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "defaultTimeZone": "Asia/Kolkata",
+  "announcements": [
+    {
+      "id": "promotion_example_2027",
+      "revision": 1,
+      "enabled": true,
+      "type": "promotion",
+      "priority": 500,
+      "title": "Seasonal Solar Growth Offer",
+      "description": "Review your latest quotations and follow up on pending proposals to boost Q1 solar installations.",
+      "imagePath": "assets/announcements/promotions/banner.webp",
+      "imageRequired": false,
+      "accessibilityDescription": "Promotional banner highlighting SaurLekha seasonal offer",
+      "layout": "promotional",
+      "accentColor": "#0F6CBD",
+      "startAt": "2027-01-01T00:00:00+05:30",
+      "endAt": "2027-01-31T23:59:59+05:30",
+      "frequency": "once_per_day",
+      "dismissible": true,
+      "showCloseButton": true,
+      "primaryButton": {
+        "text": "View Quotations",
+        "action": "navigate_to_screen",
+        "target": "quotations"
+      },
+      "secondaryButton": {
+        "text": "Not Now",
+        "action": "dismiss",
+        "target": null
+      },
+      "minVersionCode": null,
+      "maxVersionCode": null,
+      "animation": "scale"
+    }
+  ]
+}

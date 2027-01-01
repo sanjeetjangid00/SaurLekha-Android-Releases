@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "defaultTimeZone": "Asia/Kolkata",
+  "announcements": [
+    {
+      "id": "new_feature_highlights_2027",
+      "revision": 1,
+      "enabled": true,
+      "type": "feature",
+      "priority": 700,
+      "title": "Explore Smarter PDF Exports",
+      "description": "Generate branded quotations, purchase orders, and receipts in one tap — even when offline.",
+      "imagePath": "assets/announcements/new-features/banner.webp",
+      "imageRequired": false,
+      "accessibilityDescription": "New PDF export feature highlight",
+      "layout": "feature_highlight",
+      "accentColor": "#0F6CBD",
+      "startAt": "2027-01-01T00:00:00+05:30",
+      "endAt": "2027-01-31T23:59:59+05:30",
+      "frequency": "once",
+      "dismissible": true,
+      "showCloseButton": true,
+      "primaryButton": {
+        "text": "Open Release Notes",
+        "action": "navigate_to_screen",
+        "target": "release_notes"
+      },
+      "secondaryButton": {
+        "text": "Maybe Later",
+        "action": "dismiss",
+        "target": null
+      },
+      "minVersionCode": 9,
+      "maxVersionCode": null,
+      "animation": "scale"
+    }
+  ]
+}

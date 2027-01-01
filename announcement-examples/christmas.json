@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "defaultTimeZone": "Asia/Kolkata",
+  "announcements": [
+    {
+      "id": "christmas_2027",
+      "revision": 1,
+      "enabled": true,
+      "type": "festival",
+      "priority": 800,
+      "title": "Merry Christmas!",
+      "description": "Wishing you, your family, and your team warmth, joy, and peace.",
+      "imagePath": "assets/announcements/christmas/banner.webp",
+      "imageRequired": false,
+      "accessibilityDescription": "Merry Christmas greeting banner from SaurLekha",
+      "layout": "celebration",
+      "accentColor": "#B91C1C",
+      "startAt": "2027-12-25T00:00:00+05:30",
+      "endAt": "2027-12-26T00:00:00+05:30",
+      "frequency": "once",
+      "dismissible": true,
+      "showCloseButton": true,
+      "primaryButton": {
+        "text": "Thank You",
+        "action": "dismiss",
+        "target": null
+      },
+      "secondaryButton": null,
+      "minVersionCode": null,
+      "maxVersionCode": null,
+      "animation": "confetti"
+    }
+  ]
+}

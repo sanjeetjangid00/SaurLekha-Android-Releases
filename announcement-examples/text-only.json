@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "defaultTimeZone": "Asia/Kolkata",
+  "announcements": [
+    {
+      "id": "text_only_example",
+      "revision": 1,
+      "enabled": true,
+      "type": "general",
+      "priority": 300,
+      "title": "Quick Backup Reminder",
+      "description": "Remember to create a periodic encrypted backup from Data & Backup settings to keep your records doubly protected.",
+      "imagePath": null,
+      "imageRequired": false,
+      "accessibilityDescription": null,
+      "layout": "minimal",
+      "accentColor": "#0F6CBD",
+      "startAt": "2027-01-01T00:00:00+05:30",
+      "endAt": "2027-01-10T00:00:00+05:30",
+      "frequency": "once",
+      "dismissible": true,
+      "showCloseButton": true,
+      "primaryButton": {
+        "text": "Open Backup",
+        "action": "navigate_to_screen",
+        "target": "data_backup"
+      },
+      "secondaryButton": {
+        "text": "Later",
+        "action": "dismiss",
+        "target": null
+      },
+      "minVersionCode": null,
+      "maxVersionCode": null,
+      "animation": "fade"
+    }
+  ]
+}

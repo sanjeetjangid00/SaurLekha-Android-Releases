@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "defaultTimeZone": "Asia/Kolkata",
+  "announcements": [
+    {
+      "id": "version_specific_notice",
+      "revision": 1,
+      "enabled": true,
+      "type": "feature",
+      "priority": 700,
+      "title": "New Tools Ready on Your Version",
+      "description": "This announcement targets app builds with versionCode between 9 and 20 only.",
+      "imagePath": null,
+      "imageRequired": false,
+      "accessibilityDescription": null,
+      "layout": "feature_highlight",
+      "accentColor": "#0F6CBD",
+      "startAt": "2027-01-01T00:00:00+05:30",
+      "endAt": "2027-06-30T23:59:59+05:30",
+      "frequency": "once",
+      "dismissible": true,
+      "showCloseButton": true,
+      "primaryButton": {
+        "text": "View Releases",
+        "action": "open_url",
+        "target": "https://github.com/sanjeetjangid00/SaurLekha-Android-Releases/releases"
+      },
+      "secondaryButton": {
+        "text": "Later",
+        "action": "dismiss",
+        "target": null
+      },
+      "minVersionCode": 9,
+      "maxVersionCode": 20,
+      "animation": "scale"
+    }
+  ]
+}
