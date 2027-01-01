@@ -34,7 +34,7 @@
     {
       "id": "republic_day_2027",
       "revision": 1,
-      "enabled": false,
+      "enabled": true,
       "type": "festival",
       "priority": 800,
       "title": "Happy Republic Day!",
@@ -91,7 +91,7 @@
     {
       "id": "independence_day_2027",
       "revision": 1,
-      "enabled": false,
+      "enabled": true,
       "type": "festival",
       "priority": 800,
       "title": "Happy Independence Day!",
@@ -148,7 +148,7 @@
     {
       "id": "christmas_2027",
       "revision": 1,
-      "enabled": false,
+      "enabled": true,
       "type": "festival",
       "priority": 800,
       "title": "Merry Christmas!",
