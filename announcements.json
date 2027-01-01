@@ -6,7 +6,7 @@
     {
       "id": "new_year_2027",
       "revision": 1,
-      "enabled": false,
+      "enabled": true,
       "type": "festival",
       "priority": 800,
       "title": "Happy New Year 2027!",
